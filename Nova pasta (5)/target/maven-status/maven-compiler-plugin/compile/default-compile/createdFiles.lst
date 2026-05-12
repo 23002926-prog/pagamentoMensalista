@@ -1,0 +1,10 @@
+com\example\mensalistas\controlador\ControladorApi.class
+com\example\mensalistas\modelo\Jogador.class
+com\example\mensalistas\controlador\ControladorInicio.class
+com\example\mensalistas\servico\ServicoJogador.class
+com\example\mensalistas\AplicacaoMensalista.class
+com\example\mensalistas\servico\ServicoPagamento.class
+com\example\mensalistas\repositorio\RepositorioPagamento.class
+com\example\mensalistas\modelo\Pagamento.class
+com\example\mensalistas\repositorio\RepositorioJogador.class
+com\example\mensalistas\configuracao\ConfiguracaoWeb.class
